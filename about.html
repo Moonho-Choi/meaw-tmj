@@ -494,6 +494,13 @@ section.refs{padding-top:28px;padding-bottom:36px}
 .sym .ph{background:#EEF2F5}
 .cmp thead th{background:#E9EEF2}
 .cmp tbody th{background:#F6F8FA}
+/* 12-19: 글쓴이·글을 쓰는 기준 (짧은 구역이라 위아래 여백을 조금 줄임) */
+section.about-short{padding-top:clamp(36px,5vh,56px);padding-bottom:clamp(36px,5vh,56px)}
+.writer-name{font-size:19px;font-weight:700;margin-bottom:8px;color:var(--ink)}
+.writer-cred{font-size:15.5px;line-height:1.75;color:var(--muted)}
+.writer-note{margin-top:18px;max-width:64ch}
+.std-list p{max-width:64ch}
+.std-list p + p{margin-top:6px}
 </style>
 <noscript><style>.reveal,.reveal-x,.stagger>*{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -587,6 +594,31 @@ section.refs{padding-top:28px;padding-bottom:36px}
         <p class="en">“We are not treating just dentition but treating patients with malocclusion.”</p>
         <span class="who">김영호 교수</span>
         <p class="ko">우리는 치아의 배열만 치료하는 것이 아니라, 부정교합을 가진 환자를 치료합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 글쓴이 -->
+  <section id="writer" class="about-short">
+    <div class="inner">
+      <h2 class="sec-title reveal-x">글쓴이</h2>
+      <div class="reveal">
+        <h3 class="writer-name">최문호</h3>
+        <p class="writer-cred">통합치의학과 전문의<br>이음턱편한치과 대표원장 (서울 관악구)<br>단국대학교 치의학과 졸업<br>MEAW 턱관절 연구회, 한국 MEAW 교정 연구회 회원</p>
+        <p class="writer-note">이 홈페이지의 글을 쓰고 의학 내용을 확인합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 글을 쓰는 기준 -->
+  <section class="about-short">
+    <div class="inner">
+      <h2 class="sec-title reveal-x">글을 쓰는 기준</h2>
+      <div class="std-list reveal">
+        <p>의학 내용은 논문을 근거로 씁니다. 문장 끝의 번호는 글 끝의 참고문헌과 이어집니다.</p>
+        <p>연구회의 강의와 치료 증례에서 나온 내용은 출처를 따로 밝혀 적습니다.</p>
+        <p>내용을 고치면 글 끝의 날짜를 바꿉니다.</p>
+        <p>첫 화면의 회원 치과는 연구회에서 함께 공부하는 치과의사들의 치과입니다.</p>
       </div>
     </div>
   </section>
